@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Supprimer une personne</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="conteneur formulaire">
+        <form action="/deletePerson" method="POST">
+            <p>
+                <label for="form_id">id:</label> 
+                <input type="text" name="valId" id="form_id">
+            </p>
+
+            <!-- condition jinja : on affiche l'erreur(slide 128) -->
+            {% if erreur %}
+            <p class="erreur">{{ erreur }}</p>
+            {% endif %}
+
+            <button type="submit" class="btn btn-bleu">Supprimer</button>
+            <a class="btn btn-bleu" href="/">Annuler</a>
+        </form>
+    </div>
+</body>
+</html>

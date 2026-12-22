@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Suppression</title>
+</head>
+<body>
+    <!--recupere les donnees, method = POST (chap6) -->
+    <form action="/deletePerson" method="POST">
+        <!-- l'attribut name est la cle lue avec request.form dans app.py (chap6) -->
+        <p>id: <input type="text" name="valId" id="form_id"></p>
+        <input type="submit" value="Supprimer">
+    </form>
+</body>
+</html>

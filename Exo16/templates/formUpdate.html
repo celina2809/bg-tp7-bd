@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Modifier une personne</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="conteneur formulaire">
+        <!-- recupere les donnees, method = POST (chap6) -->
+        <form action="/updatePerson" method="POST">
+            <p>
+                <label for="form_id">id:</label>
+                <input type="text" name="valId" id="form_id">
+            </p>
+            <p>
+                <label for="form_nom">Nom:</label>
+                <input type="text" name="valNom" id="form_nom">
+            </p>
+            <p>
+                <label for="form_prenom">Prénom:</label>
+                <input type="text" name="valPrenom" id="form_prenom">
+            </p>
+            <p>
+                <label for="form_points">Points:</label>
+                <input type="text" name="valPoints" id="form_points">
+            </p>
+
+            {% if erreur %}
+            <p class="erreur">{{ erreur }}</p>
+            {% endif %}
+
+            <button type="submit" class="btn btn-bleu">Modifier</button>
+            <a class="btn btn-bleu" href="/">Annuler</a>
+        </form>
+    </div>
+</body>
+</html>

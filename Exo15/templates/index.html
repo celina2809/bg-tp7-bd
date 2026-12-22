@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+    <h1>Result:</h1>
+    <table border=1>
+        <!-- boucle for de jinja : une ligne tr par ligne recuperee de la base (chap6) -->
+        {% for row in data %}
+            <tr>
+                <!-- chaque ligne est un tuple  (chap6) -->
+                <td>{{ row[0] }}</td>
+                <td>{{ row[1] }}</td>
+                <td>{{ row[2] }}</td>
+                <td>{{ row[3] }}</td>
+            </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

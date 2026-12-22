@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mise à jour</title>
+</head>
+<body>
+    <!--recuperer les donnees, method = POST (chap6) -->
+    <form action="/updatePerson" method="POST">
+        <!-- les attributs name sont les cles lues avec request.form dans app.py (chap6) -->
+        <p>id: <input type="text" name="valId" id="form_id"></p>
+        <p>Nom: <input type="text" name="valNom" id="form_nom"></p>
+        <p>Prénom: <input type="text" name="valPrenom" id="form_prenom"></p>
+        <p>Points: <input type="text" name="valPoints" id="form_points"></p>
+        <input type="submit" value="Edit">
+    </form>
+</body>
+</html>
